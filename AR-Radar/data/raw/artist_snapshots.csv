@@ -1,0 +1,4 @@
+artist_id,artist_name,genre,musicbrainz_id,cumulative_listens,cumulative_unique_listeners,snapshot_date,source
+1,Chxrry,R&B,7c0f0759-ac44-4403-b366-c0a89b808504,4332,403,12/20/2026,ListenBrainz
+2,Jae Stephens,R&B,265d1eaf-902d-447f-b060-a9d6b20543cf,19100,1210,12/20/2026,ListenBrainz
+3,Natanya,R&B,ae057a6b-62e8-45ff-92cc-38f7132bd69e,4157,347,12/20/2026,ListenBrainz
