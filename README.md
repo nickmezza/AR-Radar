@@ -59,8 +59,4 @@ Planned extensions include:
 
 ListenBrainz data represents its participating listening community and is not representative of the entire music streaming market. Growth metrics require multiple dated observations, and relationships between artist milestones and audience growth do not establish causation.
 
-## Author
 
-Nicholas Mezza
-
-Rutgers Business School — Business Analytics and Information Technology
