@@ -1,10 +1,10 @@
-# A&R Radar — Emerging R&B Artist Intelligence
+# Emerging R&B Artists Research Project — A&R Radar 
 
 ## Project Overview
 
-A&R Radar is an ongoing music analytics and artist research project examining the audience development, listening activity, and commercial momentum of three emerging R&B artists: Chxrry, Jae Stephens, and Natanya.
+An ongoing music analytics and artist research project looking at the audience development, listening activity, and commercial momentum of three emerging R&B/pop artists: Chxrry, Jae Stephens, and Natanya.
 
-The project explores how quantitative music data and qualitative industry research can support artist discovery, scouting, and development within Artists & Repertoire (A&R).
+The project explores how quantitative music data and qualitative industry research can support artist discovery, scouting, and development within A&R.
 
 ## Research Objectives
 
